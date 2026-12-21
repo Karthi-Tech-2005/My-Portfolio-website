@@ -110,17 +110,14 @@ img {
 
   display: flex;
   align-items: center;
-  gap: 25px;
+  gap: 65px;
 }
 
 .brand {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 19px;
-  font-weight: 700;
+  margin-right: 0;
   white-space: nowrap;
 }
 
@@ -144,17 +141,14 @@ img {
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 20px;
-
+  gap: 28px;
   margin-left: auto;
 }
 
 .nav-links a {
-  color: var(--muted);
   font-size: 13px;
   font-weight: 600;
-
-  transition: 0.3s;
+  transition: color 0.3s ease;
 }
 
 .nav-links a:hover,
